@@ -1,0 +1,34 @@
+# Global/macOS
+.DS_Store
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.pytest_cache/
+
+# IDEs
+.idea/
+.vscode/
+
+# Project-specific
+archive/
+notebooks/exploratory/
+
+.agents/
+
+# MkDocs
+site/
+.cache/
+
+# Local backups & generated pipeline artifacts (reproduced by running 01 -> 04)
+backup/
+data/acb_shotsaggregates_20252026.csv
+data/master_shot_dataset.csv
+data/master_shot_dataset_clean.csv
+data/master_shot_dataset_enriched.csv
+data/model_audit_oof_predictions.csv
+data/scouting_outputs/
